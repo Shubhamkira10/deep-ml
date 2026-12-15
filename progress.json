@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:39:41.579Z",
+  "generated_at": "2026-12-15T12:32:17.942Z",
   "items": {
     "problem:24": {
       "kind": "problem",
@@ -656,6 +656,17 @@
       "path": "math/0047-gram-schmidt-and-orthonormal-bases",
       "first_solved_at": "2026-12-13T16:39:41.273Z",
       "last_pushed_at": "2026-12-13T16:39:41.273Z"
+    },
+    "math:409": {
+      "kind": "math",
+      "id": "409",
+      "title": "Schur Complements and the Partitioned Inverse",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/409",
+      "path": "math/0409-schur-complements-and-the-partitioned-inverse",
+      "first_solved_at": "2026-12-15T12:32:17.985Z",
+      "last_pushed_at": "2026-12-15T12:32:17.985Z"
     }
   }
 }
