@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**68** solved · 42 problems · 0 labs · 14 math · 12 intuition
+**69** solved · 42 problems · 0 labs · 14 math · 13 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -80,6 +80,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-12-12 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
 | [Average speed](https://www.deep-ml.com/intuition/average-speed) | easy | 2026-12-22 | [solution](intuition/average-speed-average-speed) |
+| [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-23 | [solution](intuition/both-lights-green-both-lights-green) |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-12 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-22 | [solution](intuition/fair-share-fair-share) |
 | [Grade a spam filter](https://www.deep-ml.com/intuition/grade-a-spam-filter) | easy | 2026-12-22 | [solution](intuition/grade-a-spam-filter-grade-a-spam-filter) |
