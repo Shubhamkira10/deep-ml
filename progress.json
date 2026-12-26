@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:24:26.054Z",
+  "generated_at": "2026-12-26T12:07:01.914Z",
   "items": {
     "problem:24": {
       "kind": "problem",
@@ -895,6 +895,19 @@
       "last_pushed_at": "2026-12-25T17:24:24.930Z",
       "language": "python",
       "lines": 7
+    },
+    "intuition:switch-or-stay": {
+      "kind": "intuition",
+      "id": "switch-or-stay",
+      "title": "Switch or stay?",
+      "difficulty": "easy",
+      "category": "Counting chances",
+      "url": "https://www.deep-ml.com/intuition/switch-or-stay",
+      "path": "intuition/switch-or-stay-switch-or-stay",
+      "first_solved_at": "2026-12-26T12:07:01.553Z",
+      "last_pushed_at": "2026-12-26T12:07:01.553Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
