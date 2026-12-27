@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:07:01.914Z",
+  "generated_at": "2026-12-27T16:34:39.595Z",
   "items": {
     "problem:24": {
       "kind": "problem",
@@ -908,6 +908,19 @@
       "last_pushed_at": "2026-12-26T12:07:01.553Z",
       "language": "python",
       "lines": 16
+    },
+    "intuition:which-sum-comes-up-most": {
+      "kind": "intuition",
+      "id": "which-sum-comes-up-most",
+      "title": "Which sum comes up most?",
+      "difficulty": "easy",
+      "category": "Counting chances",
+      "url": "https://www.deep-ml.com/intuition/which-sum-comes-up-most",
+      "path": "intuition/which-sum-comes-up-most-which-sum-comes-up-most",
+      "first_solved_at": "2026-12-27T16:34:38.063Z",
+      "last_pushed_at": "2026-12-27T16:34:38.063Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
