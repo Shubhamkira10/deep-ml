@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**77** solved · 45 problems · 0 labs · 14 math · 18 intuition
+**78** solved · 45 problems · 0 labs · 14 math · 19 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -95,6 +95,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Same birthday in the room](https://www.deep-ml.com/intuition/same-birthday) | easy | 2026-12-23 | [solution](intuition/same-birthday-same-birthday-in-the-room) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-12 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [Switch or stay?](https://www.deep-ml.com/intuition/switch-or-stay) | easy | 2026-12-26 | [solution](intuition/switch-or-stay-switch-or-stay) |
+| [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-30 | [solution](intuition/the-billionaire-the-billionaire) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-15 | [solution](intuition/the-shadow-the-shadow) |
 | [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-12-15 | [solution](intuition/line-of-best-fit-through-the-cloud) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-17 | [solution](intuition/walk-downhill-walk-downhill) |
