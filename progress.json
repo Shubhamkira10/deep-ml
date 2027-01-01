@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:22:23.903Z",
+  "generated_at": "2027-01-01T16:11:50.569Z",
   "items": {
     "problem:24": {
       "kind": "problem",
@@ -1008,6 +1008,19 @@
       "path": "math/0008-vector-norms-and-linear-independence",
       "first_solved_at": "2026-12-31T17:08:32.309Z",
       "last_pushed_at": "2026-12-31T17:08:32.309Z"
+    },
+    "intuition:average-growth": {
+      "kind": "intuition",
+      "id": "average-growth",
+      "title": "Average growth",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/average-growth",
+      "path": "intuition/average-growth-average-growth",
+      "first_solved_at": "2027-01-01T16:11:49.302Z",
+      "last_pushed_at": "2027-01-01T16:11:49.302Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
